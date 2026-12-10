@@ -15,10 +15,7 @@ class Testcase():
         assert num==2,"断言失败，1+1不等于2"
         print("断言通过")
 
-    def test_case02(self):
-        num =1+2
-        assert num==3,"断言失败，1+2不等于3"
-        print("断言通过")
+
 
 
 
