@@ -7,7 +7,7 @@ class Testcase():
         print("end")
     def setUp(self):
         print("这是在类中的前置")
-    def tearDown(self):
+    def tearDown1(self):
         print("这是在类中的后置")
 
 
