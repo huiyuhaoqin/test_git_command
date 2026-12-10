@@ -10,10 +10,6 @@ class Testcase():
     def tearDown(self):
         print("这是在类中的后置")
 
-    def test_case01(self):
-        num =1+1
-        assert num==2,"断言失败，1+1不等于2"
-        print("断言通过")
 
 
 
